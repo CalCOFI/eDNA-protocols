@@ -13,9 +13,11 @@ Protocols for sampling, processing, and analysis of eDNA collected on CalCOFI cr
 [MOSAIC CTD Sampling](https://github.com/CalCOFI/MOSAIC_CTD_Sampling)
 
 ## DNA Extraction
-[Phenol:chloroform Extraction from Membrane Filters](https://github.com/CalCOFI/Membrane-phenol-DNA-extraction)
+[Manual Phenol:chloroform Extraction from Membrane Filters](https://github.com/CalCOFI/Membrane-phenol-DNA-extraction)
 
-[Phenol:chloroform Extraction from Sterivex](https://github.com/CalCOFI/Sterivex-phenol-DNA-extraction)
+[Manual Phenol:chloroform Extraction from Sterivex](https://github.com/CalCOFI/Sterivex-phenol-DNA-extraction)
+
+[Robotic Extraction from Membrane Filters with the Promega Maxwell RSC 48](https://github.com/CalCOFI/MOSAIC_eDNA_extraction)
 
 ## PCR
 
